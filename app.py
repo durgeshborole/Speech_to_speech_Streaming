@@ -16,7 +16,7 @@ os.system("apt-get update && apt-get install -y ffmpeg")
 # --- External Libraries ---
 import edge_tts
 from deep_translator import GoogleTranslator
-from faster_whisper import WhisperModel
+import whisper
 from pydub import AudioSegment
 
 # --- CONFIGURATION ---
@@ -56,7 +56,7 @@ class Segment:
 @st.cache_resource
 def load_whisper_model(model_size):
     # int8 quantization helps keep memory usage lower even for large models
-    return WhisperModel(model_size, device="cpu", compute_type="int8")
+    return whisper.load_model(model_size, device="cpu", compute_type="int8")
 
 def get_video_duration(video_path):
     cmd = [

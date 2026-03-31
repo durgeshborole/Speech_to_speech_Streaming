@@ -1,5 +1,5 @@
 streamlit==1.32.2
-faster-whisper==1.0.3
+openai-whisper==20231117
 edge-tts==6.1.9
 deep-translator==1.11.4
 pydub==0.25.1
