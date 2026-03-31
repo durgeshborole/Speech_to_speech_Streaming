@@ -1,0 +1,8 @@
+streamlit
+faster-whisper
+edge-tts
+deep-translator
+pydub
+librosa
+yt-dlp
+numpy
